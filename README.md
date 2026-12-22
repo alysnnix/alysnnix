@@ -22,7 +22,7 @@
 }
 ```
 
-Hi, I'm Aly. I build web products in Brazil, and I like the parts where a slow page or a failed payment costs real money.
+Hi, my name is Aly and I am a software engineer.
 
 ```console
 $ aly --help
