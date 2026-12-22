@@ -39,15 +39,15 @@ $ ls -la ~/made
 total 5
 drwxr-xr-x  aly  staff   4096  Oct 23 13:40  .
 drwxr-xr-x  aly  staff   4096  Jun 01  2021  ..
+drwxr-xr-x  aly  staff   4096  Dec 21 18:29  vmx/
 drwxr-xr-x  aly  staff   4096  Oct 21 22:18  framebudget/
 drwxr-xr-x  aly  staff   4096  Oct 21 20:05  aly.engineer/
 drwxr-xr-x  aly  staff   4096  Oct 23 13:02  resume.aly.engineer/
 drwxr-xr-x  aly  staff   4096  Jul 20 11:47  apollo-fleet/
-drwxr-xr-x  aly  staff   4096  Jul 03 16:30  devproxy/
 ```
 
+- [`vmx/`](https://vmx.aly.run) runs GitHub Actions jobs on your own Linux machine, each in a disposable rootless microVM. Go, MIT.
 - [`framebudget/`](https://framebudget.dev) measures a device's frame budget before the first paint and enables only the effects that fit. 4.6 KB gzip, React, Vue and Angular bindings, MIT.
-- [`devproxy/`](https://github.com/alysnnix/devproxy) one loopback IP per Docker Compose project, so ports stop colliding. Go.
 - [`apollo-fleet/`](https://github.com/alysnnix/apollo-fleet) several isolated Apollo streaming hosts on one Windows box. Rust.
 - [`aly.engineer/`](https://aly.engineer) my site, lab and [blog](https://aly.engineer/blog).
 - [`resume.aly.engineer/`](https://resume.aly.engineer) my resume. Astro, pt-BR and en, Cloudflare Workers.
